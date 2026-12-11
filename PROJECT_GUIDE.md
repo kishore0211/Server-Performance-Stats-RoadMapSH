@@ -448,78 +448,7 @@ Check that all five monitoring sections display the expected information.
 
 ---
 
-# Part 7: Publishing the Project on GitHub
-
-## Step 24: Configure Git
-
-Set your Git identity:
-
-```bash
-git config --global user.name "Your GitHub Name"
-git config --global user.email "Your GitHub Email"
-```
-
-Git uses this information to identify the author of commits.
-
-## Step 25: Initialise the repository
-
-```bash
-git init
-```
-
-This creates a local Git repository in the current project directory.
-
-Set the default branch name:
-
-```bash
-git branch -M main
-```
-
-This names the current branch `main`.
-
-## Step 26: Stage the script
-
-```bash
-git add server-stats.sh
-```
-
-Git uses staging to select which changes should be included in the next commit.
-
-## Step 27: Create the first commit
-
-```bash
-git commit -m "Initial commit: Add server performance monitoring script"
-```
-
-A commit records a snapshot of the staged changes.
-
-## Step 28: Connect the GitHub repository
-
-Create a new repository on GitHub.
-
-Then connect your local repository to it:
-
-```bash
-git remote add origin YOUR_REPOSITORY_URL
-```
-
-Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL.
-
-## Step 29: Push the project
-
-```bash
-git push -u origin main
-```
-
-This uploads your local commits to the GitHub repository.
-
-GitHub HTTPS authentication may require a Personal Access Token instead of your normal account password.
-
-Never publish your Personal Access Token or store it inside your project files.
-
----
-
-# Part 8: Final Verification
+# Part 7: Final Verification
 
 Before considering the project complete, verify the following:
 
@@ -530,7 +459,6 @@ Before considering the project complete, verify the following:
 - [ ] The top five CPU processes are displayed.
 - [ ] The top five memory processes are displayed.
 - [ ] The output is readable and organised.
-- [ ] The project is uploaded to GitHub.
 - [ ] The README explains the project.
 - [ ] This guide explains how to build it from scratch.
 
